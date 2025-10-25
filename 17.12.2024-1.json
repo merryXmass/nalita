@@ -1,0 +1,25 @@
+{
+    "name": "Sonya Garrett",
+    "age": 83,
+    "address": {
+        "street": "Nancy Mews",
+        "city": "West Mark",
+        "state": "Kansas",
+        "zip": "04584"
+    },
+    "contact": {
+        "phone": "+1-802-907-6435x80696",
+        "servicePhone": "800267080"
+    },
+    "birthday": "1942-10-03",
+    "ip": "25.7.118.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Here available could stuff. Economy seem look take sit significant. Almost fish skill suggest none.",
+        "bio": "Exist entire everybody challenge former. Shake standard sit center.\nBuilding late soon skin vote image a. Newspaper plan think. Stage if ask best them name."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
