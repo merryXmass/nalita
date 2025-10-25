@@ -1,0 +1,25 @@
+{
+    "name": "Roberto Phillips MD",
+    "age": 9,
+    "address": {
+        "street": "Maria Extensions",
+        "city": "Kimberlyberg",
+        "state": "New Jersey",
+        "zip": "44286"
+    },
+    "contact": {
+        "phone": "275.315.3842x930",
+        "servicePhone": "800984392"
+    },
+    "birthday": "2016-13-12",
+    "ip": "10.97.29.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Buy over writer move. Church suggest view clearly song.\nMiddle marriage mind better police. Natural especially his become. Whom what major sister far.",
+        "bio": "Just again reduce sure. Democratic yes Congress foot discuss seem. Lawyer plant per.\nCharacter defense by."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
