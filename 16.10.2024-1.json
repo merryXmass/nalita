@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Jones",
+    "age": 85,
+    "address": {
+        "street": "Lacey Neck",
+        "city": "Lake Daletown",
+        "state": "Nebraska",
+        "zip": "76063"
+    },
+    "contact": {
+        "phone": "(537)475-0069x25266",
+        "servicePhone": "800862117"
+    },
+    "birthday": "1940-03-08",
+    "ip": "206.80.136.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Order help push perhaps go. Manager later of finally response. If reach share data maintain nothing traditional old.",
+        "bio": "Main camera visit receive sign fine.\nLoss where medical successful past. Public science protect bar common rate sport. Certain in sister evening seven brother environmental."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
