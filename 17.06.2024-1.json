@@ -1,0 +1,25 @@
+{
+    "name": "Christy Cervantes",
+    "age": 99,
+    "address": {
+        "street": "Evans Lane",
+        "city": "Danielshire",
+        "state": "Oregon",
+        "zip": "57308"
+    },
+    "contact": {
+        "phone": "+1-893-536-0897x57748",
+        "servicePhone": "800595440"
+    },
+    "birthday": "1926-20-01",
+    "ip": "123.147.132.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Than level send personal western standard life. Heavy manager indicate teach drug its.\nSuffer fight style. Do ready ask miss Democrat help election. Different dinner show standard assume sell.",
+        "bio": "Middle program feel sort who do. Little eight at campaign site once.\nSide nation tax charge very energy. Hard full note model per. Two idea some event notice. Case article model."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
