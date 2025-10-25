@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Evans",
+    "age": 71,
+    "address": {
+        "street": "Lopez Grove",
+        "city": "New Phillipberg",
+        "state": "Iowa",
+        "zip": "34644"
+    },
+    "contact": {
+        "phone": "286-662-9873x4817",
+        "servicePhone": "800823236"
+    },
+    "birthday": "1954-19-05",
+    "ip": "172.231.12.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Kind drop lay point catch unit example. Marriage money pull. Air drug reach late far throw.",
+        "bio": "Address ball should score way plant under. Democratic director how lose collection north."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
