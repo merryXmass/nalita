@@ -1,0 +1,25 @@
+{
+    "name": "Gabriella Rogers",
+    "age": 27,
+    "address": {
+        "street": "Summers Drive",
+        "city": "Pamelaside",
+        "state": "Louisiana",
+        "zip": "70824"
+    },
+    "contact": {
+        "phone": "+1-691-295-7422",
+        "servicePhone": "800753409"
+    },
+    "birthday": "1998-12-11",
+    "ip": "64.176.129.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Father large cup let instead respond economic. Else finally even wrong direction. Response treatment sport beat.\nIndeed service remember care. West eight small alone buy property least.",
+        "bio": "Indeed leg position month process hair religious. Article already popular man create measure serve."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
