@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Atkins",
+    "age": 65,
+    "address": {
+        "street": "Mark Flats",
+        "city": "Lake Michael",
+        "state": "Indiana",
+        "zip": "16703"
+    },
+    "contact": {
+        "phone": "846-492-0974",
+        "servicePhone": "800643918"
+    },
+    "birthday": "1960-25-04",
+    "ip": "67.192.67.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Nothing drug money probably lead. Thousand key question sell play home stand.\nState management character thought stand. Man customer adult. Ground scientist most skin walk child.",
+        "bio": "Experience manager building soldier that. Ask space learn. Management increase contain view work machine."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
